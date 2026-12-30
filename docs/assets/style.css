@@ -1,3 +1,6 @@
 .main-container {
   padding: 1.5rem 0;
 }
+@media screen and (max-width: 480px) {
+  #main table th, #main table td { padding: 0.5em 0.4em; }
+}

@@ -11,14 +11,18 @@
 ## Past Exams
 These are past written (paper-based) exams. The format and coverage of this semester's exams may differ.
 
-| Semester    | Midterm | Final |
-|-------------|---------|-------|
-| 2026 Fall   | [Exam](/assets/files/pastExams/2026_Fall_Midterm.pdf), [answers](/assets/files/pastExams/2026_Fall_Midterm_Answers.pdf) | [Exam](/assets/files/pastExams/2026_Fall_Final.pdf), [answers](/assets/files/pastExams/2026_Fall_Final_Answers.pdf) |
-| 2019 Fall   | [Exam with answers](/assets/files/pastExams/2019_Fall_CS101_Midterm.pdf) | [Exam with answers](/assets/files/pastExams/2019_Fall_CS101_Final.pdf) |
-| 2019 Spring | [Exam with answers](/assets/files/pastExams/2019_Spring_CS101_Midterm.pdf) | [Exam with answers](/assets/files/pastExams/2019_Spring_CS101_Final.pdf) |
-| 2018 Fall   | [Exam](/assets/files/pastExams/2018_Fall_CS101_Midterm.pdf) | [Exam](/assets/files/pastExams/2018_Fall_CS101_Final.pdf) |
-| 2017 Spring | [Exam](/assets/files/pastExams/2017_Spring_CS101_Midterm.pdf) | [Exam](/assets/files/pastExams/2017_Spring_CS101_Final.pdf) |
-| 2016 Spring | [Exam](/assets/files/pastExams/2016_Spring_CS101_Midterm.pdf) | - |
-| 2011 Spring | - | [Exam](/assets/files/pastExams/2011_Spring_CS101_Final.pdf) |
-
-- [2017 Fall pass exam](/assets/files/pastExams/2017_Fall_CS101_Pass_Exam.pdf)
+| Year | Semester | Type | Exam | Answers |
+|---|---|---|---|---|
+| 2026 | Fall | Final | [Exam](/assets/files/pastExams/2026_Fall_Final.pdf) | [Answers](/assets/files/pastExams/2026_Fall_Final_Answers.pdf) |
+| 2026 | Fall | Midterm | [Exam](/assets/files/pastExams/2026_Fall_Midterm.pdf) | [Answers](/assets/files/pastExams/2026_Fall_Midterm_Answers.pdf) |
+| 2019 | Fall | Final | [Exam](/assets/files/pastExams/2019_Fall_CS101_Final.pdf) | In the exam file |
+| 2019 | Fall | Midterm | [Exam](/assets/files/pastExams/2019_Fall_CS101_Midterm.pdf) | In the exam file |
+| 2019 | Spring | Final | [Exam](/assets/files/pastExams/2019_Spring_CS101_Final.pdf) | In the exam file |
+| 2019 | Spring | Midterm | [Exam](/assets/files/pastExams/2019_Spring_CS101_Midterm.pdf) | In the exam file |
+| 2018 | Fall | Final | [Exam](/assets/files/pastExams/2018_Fall_CS101_Final.pdf) | [Answers](/assets/files/pastExams/2018_Fall_CS101_Final_Answers.pdf) |
+| 2018 | Fall | Midterm | [Exam](/assets/files/pastExams/2018_Fall_CS101_Midterm.pdf) | [Answers](/assets/files/pastExams/2018_Fall_CS101_Midterm_Answers.pdf) |
+| 2017 | Fall | Pass | [Exam](/assets/files/pastExams/2017_Fall_CS101_Pass_Exam.pdf) | [Answers](/assets/files/pastExams/2017_Fall_CS101_Pass_Exam_Answers.pdf) |
+| 2017 | Spring | Final | [Exam](/assets/files/pastExams/2017_Spring_CS101_Final.pdf) | [Answers](/assets/files/pastExams/2017_Spring_CS101_Final_Answers.pdf) |
+| 2017 | Spring | Midterm | [Exam](/assets/files/pastExams/2017_Spring_CS101_Midterm.pdf) | [Answers](/assets/files/pastExams/2017_Spring_CS101_Midterm_Answers.pdf) |
+| 2016 | Spring | Midterm | [Exam](/assets/files/pastExams/2016_Spring_CS101_Midterm.pdf) | [Answers](/assets/files/pastExams/2016_Spring_CS101_Midterm_Answers.pdf) |
+| 2011 | Spring | Final | [Exam](/assets/files/pastExams/2011_Spring_CS101_Final.pdf) | [Answers](/assets/files/pastExams/2011_Spring_CS101_Final_Answers.pdf) |
