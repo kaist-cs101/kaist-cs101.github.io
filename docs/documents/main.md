@@ -81,6 +81,10 @@ Except for menstrual leave, email the documents to [head_ta@cs101.kaist.ac.kr](m
 - Reference book (optional): Practical Programming: An Introduction to Computer Science Using Python 3.6 (3rd Edition) by Paul Gries, Jennifer Campbell, and Jason Montojo, Pragmatic Bookshelf, 2017, ISBN 978-1680502688 (Korean: 978-8960771338)
 - [Robot lecture notes](/assets/files/cs1robots.pdf) (cs1robots.py), [photo processing lecture notes](/assets/files/cs1media.pdf) (cs1media.py), and [tutorial for cs1graphics](/assets/files/cs1graphics.pdf)
 
+## Past Exams
+- [2026 Fall midterm and final exams](/assets/files/pastExams/2026_Fall_Exams.pdf)
+- [2026 Fall midterm and final exam answers](/assets/files/pastExams/2026_Fall_Exam_Answers.pdf)
+
 ## Pass Exam and Course Retake
 The pass exam is for students who have already learned programming. Only students who have never taken CS.10001 may apply. This semester, it is held on **Wednesday, March 3, 2027, at 19:00 in Bldg. N1, Rm. 102**.
 
