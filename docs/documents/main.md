@@ -1,182 +1,94 @@
-## (2026 Fall) CS.10001 Introduction to Programming
+## (2027 Spring) CS.10001 Introduction to Programming
 
-> The objective of CS.10001 is to teach *programming skills* and *computational thinking*. The first is important because programming is needed in all areas of science and engineering, although very different programming languages are used. The second is perhaps even more important, as it influences how you go about solving a problem. Fifty years ago, the solution to a problem in mathematics or engineering was often a formula. Today, it is usually an algorithm.
-
----
- 
-#### [Lectures] 
-- Starting from August 31st, there will be an **offline lecture** each week in English at E11.
-- You should submit your student ID and name by the QR code on the seat. Details are on [Elice](https://kaist.elice.io/courses/786861).
-
-#### [Lab Sessions] 
-- Students must join lab sessions offline at Creative Learning Building (E11).
-- The head TA will lecture at the beginning of each lab session.
-- Then, the students should do the programming practice with the TAs. Please follow the instructions that will be given at the first lab lecture.
-- Please enroll in the Elice system through the link below. [KAIST CS.10001 @ Elice (2026 Fall)](https://kaist.elice.io/courses/786861).
-- Once you log into the Elice system, please check the announcement board regularly for information about the course.
-
-## Links
-### Elice Course
-- [KAIST CS.10001 @ Elice (2026 Fall)](https://kaist.elice.io/courses/786861)
-
-### Schedule
-- [KAIST CS.10001 Schedule (2026 Fall)](https://docs.google.com/spreadsheets/d/1Yqw43_CfU_IyP22pxK6MDpZUI30_XpIz1bLTnE5mtT0)
-
-### Documents
-- [Syllabus](https://drive.google.com/file/d/1-w-0PBXggbQqF3xU3NdqLSOENxxlNpFJ/view?usp=sharing)
-- Lecture and lab notes are available on [Elice](https://kaist.elice.io/courses/786861)
-
-### Practice Materials
-- [Python 3 Libraries for CS.10001](/assets/files/cs101_libraries_py35.zip)
-- [Robot notes for CS.10001](/assets/files/cs1robots.pdf)
-- [Robot worlds for CS.10001](/assets/files/worlds.zip)
-- [cs1media notes for CS.10001](/assets/files/cs1media.pdf)
-- [cs1graphics notes for CS.10001](/assets/files/cs1graphics.pdf)
+### Links
+- [Course schedule (2027 Spring)](https://docs.google.com/spreadsheets/d/10xVyOK_lVVcDJUWkHUCmncVD8b-0WI-VtXW5Cx4XUEI)
+- Syllabus: TBD
+- Practice materials: see "Materials and Software" below
 
 ---
 
-## Syllabus
+## Instructors
+- Prof. Sooel Son, KAIST School of Computing (Sections A-E)
+- Prof. In-Young Ko, KAIST School of Computing (Sections F-J)
 
-### Instructor
-- Prof. Geehyuk Lee, [geehyuk@kaist.ac.kr](mailto:geehyuk@kaist.ac.kr)
-- Prof. In-Young Ko, [iko@kaist.ac.kr](mailto:iko@kaist.ac.kr)
+## Teaching Assistants
+- Eunho Cho (representative, [head_ta@cs101.kaist.ac.kr](mailto:head_ta@cs101.kaist.ac.kr))
+- Eunchan Park ([eunchan.park@kaist.ac.kr](mailto:eunchan.park@kaist.ac.kr))
+- Hyunjun Ahn ([a.hyunjun@kaist.ac.kr](mailto:a.hyunjun@kaist.ac.kr))
+- Jonguk Jeon ([jonguk.jeon@kaist.ac.kr](mailto:jonguk.jeon@kaist.ac.kr))
+- Junho Myung ([junho00211@kaist.ac.kr](mailto:junho00211@kaist.ac.kr))
+- TBD
 
-### Admin. Staff
-For all admin. matters for the School of Computing office, please get in touch with Seong Hee Kang, [diane813@kaist.ac.kr](mailto:diane813@kaist.ac.kr), 042-350-3505, E3-1 1402
+For administrative matters, please contact Seong Hee Kang ([diane813@kaist.ac.kr](mailto:diane813@kaist.ac.kr), 042-350-3505, Bldg. E3-1, Rm. 1402).
 
-### Teaching Assistants
-5-7 TAs will be assigned to each section
+## Course Overview
+The objective of CS.10001 is to teach *programming skills* and *computational thinking*. Programming skills are essential because programming is a fundamental tool across all areas of science and engineering. Computational thinking is even more critical, as it shapes the way problems are approached and solved. Fifty years ago, the solution to a problem in mathematics or engineering was often a formula; today, it is typically an algorithm. Now that AI tools can generate code, the ability to read, verify, and fix code yourself matters even more.
 
-### Head TAs
-- Representative Head TA: Eunho Cho, [head_ta@cs101.kaist.ac.kr](mailto:head_ta@cs101.kaist.ac.kr)
-- Labs A & E: Eunchan Park, [eunchan.park@kaist.ac.kr](mailto:eunchan.park@kaist.ac.kr)
-- Labs B & I: Jonguk Jeon, [jonguk.jeon@kaist.ac.kr](mailto:jonguk.jeon@kaist.ac.kr)
-- Labs F & J: Junho Myung, [junho00211@kaist.ac.kr](mailto:junho00211@kaist.ac.kr)
-- Labs C & G: ChangYoon Lee, [cyoon47@kaist.ac.kr](mailto:cyoon47@kaist.ac.kr)
-- Labs D & H: Hyunjun Ahn, [a.hyunjun@kaist.ac.kr](mailto:a.hyunjun@kaist.ac.kr)
+Python is free, open-source, multi-platform, and designed for ease of learning, so universities around the world use it to teach introductory programming. Yet Python is not a toy. It is the main language of modern AI and data science, with libraries such as PyTorch, NumPy, and pandas, and it is widely used in scientific computing, web services, and automation. What you learn in this course can be applied directly to study and research in your own field.
 
-### Course Objective
-The objective of CS.10001 is to teach *programming skills* and *computational thinking*. Programming skills are essential because programming is a fundamental tool across all areas of science and engineering. Computational thinking is even more critical, as it shapes the way problems are approached and solved. Fifty years ago, the solution to a problem in mathematics or engineering was often a formula; today, it is typically an algorithm.
- 
-### Course Structure
-Since spring 2010, CS.10001 has used **Python**, a programming language *designed for ease of learning*. Python is widely adopted by universities around the world for *teaching introductory programming*. It is free, open-source, and multi-platform.
- 
-*Python is not a toy*. Python is the basis for much of the programming at Google (for instance, Python is the original and main framework for the Google App Engine platform). Python is used intensively in numerical computations, for instance at NASA. The *numerical Python* library supports vectorization and is widely used in scientific computation. Python is also the language of choice for writing user interfaces for applications on high-end Nokia phones. Large portions of games (such as Civilization IV) are written in Python. Python is becoming the language of choice in mathematics, used for instance by graph algorithm libraries, or the open-source mathematics software system Sage (an open-source competitor to Maple or Mathematica).
- 
-**Section and Lecture.** CS.10001 consists of about 500 students. All sections take offline lectures, which is once a week for 60~120 minutes. In addition, the Korean version of the CS.10001 lectures is available in [KOOC (KAIST Massive Open Online Courses)](https://kooc.kaist.ac.kr/cs101). These lectures would be helpful for those who have difficulties in taking the English lectures.
+## Course Structure
+About 500 students take CS.10001 in ten sections (A-J). Each week, you attend one 90-minute lecture and one three-hour lab, both offline. Lectures introduce the concepts, and if you have difficulty with the English lectures, a Korean version is available on [KOOC](https://online.kaist.ac.kr/courses/66d16fb48004c3e1b006ae2e). In the lab, you put those concepts into practice by writing code, with a head TA and helper TAs there to help. Homework gives you further practice, and the exams are based on the lectures, labs, and homework.
 
-**Lab Session.** Each section meets once a week for a *three-hour lab session* supervised by a *head TA*, with some *helper TA*’s around (undergraduate students). Students need to attend the lab session every week. One of the tasks done during the lab has to be marked off by a TA so that we know that you were there and did your best.
+All lecture notes, code, slides, and programming tasks are provided on Elice, an online programming education platform. **We do not use KLMS, so you must register on Elice.** This website provides the syllabus, the software needed for the labs and for practicing on your own computer, and other course information.
 
-**Homework.** There will also be one course criteria-based simple quiz assignment, and four take-home assignments where you must program slightly more complex tasks.
+## Schedule and Location
 
-**Elice.** We will also make use of the online programming education platform, [Elice](https://kaist.elice.io/courses/786861). Elice contains lecture notes, codes, slides, and programming tasks for CS.10001. **We will not use KLMS. Therefore, you should register the Elice.**
+|             | Sections      | Time            | Room                                   |
+|-------------|---------------|-----------------|----------------------------------------|
+| **Lecture** | A, B, C, D, E | Tue 10:30-12:00 | Creative Bldg. (E11) 304               |
+|             | F, G, H, I, J | Tue 10:30-12:00 | Creative Bldg. (E11) 104 (Turman Hall) |
+| **Lab**     | A / B         | Mon 9:00-12:00  | Creative Bldg. (E11) 307 / 308         |
+|             | C / D         | Tue 13:00-16:00 | Creative Bldg. (E11) 307 / 308         |
+|             | E / F         | Wed 9:00-12:00  | Creative Bldg. (E11) 307 / 308         |
+|             | G / H         | Thu 13:00-16:00 | Creative Bldg. (E11) 307 / 308         |
+|             | I / J         | Fri 9:00-12:00  | Creative Bldg. (E11) 307 / 308         |
 
-**Course Website.** The comprehensive [course website](http://cs101.kaist.ac.kr/) contains the syllabus and links to all the software you need in the labs (or to do the lab tasks on your own computer). All other information, such as professors, TAs, and schedules can be found on the course website as well.
+The lab schedule is tentative. Changes will be posted on this website. For weekly dates, see the [course schedule](https://docs.google.com/spreadsheets/d/10xVyOK_lVVcDJUWkHUCmncVD8b-0WI-VtXW5Cx4XUEI).
 
-### Grading
-CS.10001 grading consists of two parts: practice and theory.
- 
-Practice points are collected as follows:
-- 100 points for lecture attendance
-- 100 points for lab work
-- 50 points for course criteria-related homework (HW0, during the second week of semester), given only when you score 100%
-- 100 points for programming homework
+## Grading
+CS.10001 grading is based on **four written (paper-based) exams** of 1 to 2 hours (**Weeks 4, 8, 12, and 16**), **each worth 25%**. The final score is the exam total minus deductions for absences and for late or missing homework. Homework is checked only for on-time submission, regardless of your score on it. A final score below 40 results in NR (or D+). Every student will receive a letter grade (A-F).
 
-Students need to collect at least 300 practice points. Only the students who scored 300~350 practice points are entitled to be graded. Students who did not earn 300 practice points receive a fail grade.
- 
-Theory points are collected as follows:
-- Midterm exam - 40%
-- Final exam - 60%
+**You will receive an F if:**
+- your final score is below 20,
+- you miss one third or more of the lectures and labs (see Attendance), or
+- you cheat on an exam, use AI in a lab, or attend on behalf of another student.
 
-Theory Points Cut for
-- NR (or D+) - 40
-- F - 20
+## Attendance
+**You may miss up to three sessions (lectures and labs combined)** after the add/drop period without a deduction, for any reason. **Points are deducted from the fourth absence, and missing one third or more results in an F.** Approved absences are not counted. Unrecorded attendance counts as an absence regardless of the reason, including mistakes, lateness, and device or network problems, and **correction requests are not accepted**.
 
-**The final score for CS.10001 is determined entirely by the theory points.**
+- **Lectures.** Check in twice through the QR code at your seat, first **between 10:25 and 10:35**, and again **within 5 minutes after the professor announces the end of the lecture** (based on form submission time).
+- **Labs.** Complete the lab practice, have it checked by a TA, and sign the attendance sheet in front of the TA. Entry is not allowed after 15 minutes, and there are **no make-up labs**.
 
-**The practice points over 300 are ONLY qualifications for grading.**
+## Approved Absence
+Under the KAIST Curriculum Operation Guidelines, **only the following absences are approved**.
 
-**Cheating is strongly forbidden.** Cheating on homework or exams will give an F. Both the copier and source provider will obviously get an F grade. **Note that if you look at another’s HW or Lab program code, it will be considered cheating.**
+- **Menstrual leave.** Request through the KAIST system.
+- **Military service (e.g., reserve forces training).** Submit an official confirmation of attendance.
+- **Bereavement.** Submit the death certificate and a family relationship certificate. Approved within 5 days of the death of a spouse or a parent (own or spouse's), or 3 days for a grandparent or sibling (own or spouse's), a child, or a child's spouse.
+- **Childbirth.** Submit supporting documents. Approved within 20 days of the birth for the student's own childbirth, or 5 days for a spouse's.
 
-**Using ChatGPT, AI-assisted tools, or any personal IDEs(e.g. Pycharm, VSCode, Web IDEs like W3schools) will be considered cheating.**
+Except for menstrual leave, email the documents to [head_ta@cs101.kaist.ac.kr](mailto:head_ta@cs101.kaist.ac.kr) **within 6 days of the absence**. If a lecture and a lab fall on the same day, menstrual leave covers only the lecture, while the others cover both.
 
-Every student will receive a letter grade (A-F).
+**Other absences are not approved in principle, including illness** and events whose date you can choose or change, such as the military service examination. Although the guidelines leave approval to the instructor's discretion, health checkups are not approved because you can choose the date. In truly unavoidable cases, contact your professor directly.
 
-### Attendance Check
+## Use of AI
+- **Exams (AI-Free).** No AI or electronic devices. **Violations result in an F** and are handled under university regulations.
+- **Labs (AI-Free).** Use only the lab computers, and access only Elice and the course website. **Using AI is considered cheating and results in an F.** Using personal devices or accessing any other website **counts as an absence** for that lab, as does leaving the lab for 10 minutes or more without a TA's permission.
+- **Homework (AI-Aided).** You may use AI to understand concepts and debug your code. No AI use report is required.
 
-**Lecture Attendance Check.** Attendance is checked by two methods, and students should satisfy both methods. 
+## Materials and Software
+- Software (free): Python 3, Pillow, cs1graphics.py, cs1robots.py, and cs1media.py
+  - [Python 3 libraries for CS.10001](/assets/files/cs101_libraries_py35.zip)
+  - [Robot worlds for CS.10001](/assets/files/worlds.zip)
+- Reference book (optional): Practical Programming: An Introduction to Computer Science Using Python 3.6 (3rd Edition) by Paul Gries, Jennifer Campbell, and Jason Montojo, Pragmatic Bookshelf, 2017, ISBN 978-1680502688 (Korean: 978-8960771338)
+- [Robot lecture notes](/assets/files/cs1robots.pdf) (cs1robots.py), [photo processing lecture notes](/assets/files/cs1media.pdf) (cs1media.py), and [tutorial for cs1graphics](/assets/files/cs1graphics.pdf)
 
-- Students must access the QR code on the right of the seat (for E11 Turman Hall) or the back of the seat (for E11 Room 304) and submit the form from 10:15 to 10:45. If there is a network issue to access QR code, student must send a mail to Hyunjun Ahn (a.hyunjun@kaist.ac.kr) until 12:00 with a photo with clock, seat QR code, and class presentation screen.
-- TA will take a photo of the classroom and check for empty seats at a random time after the start of class.
+## Pass Exam and Course Retake
+The pass exam is for students who have already learned programming. Only students who have never taken CS.10001 may apply. This semester, it is held on **Wednesday, March 3, 2027, at 19:00 in Bldg. N1, Rm. 102**.
 
-Attendance will be regarded as absent, when two or more students use the same QR code, student use the QR code of empty seats, or student take a seat without a QR code. If student want to claim their attendance record, student must send a mail to Hyunjun Ahn (a.hyunjun@kaist.ac.kr) in 6 days after the class.
+- **Format.** A two-hour written (paper-based) exam with five problems. Write your answers in Python 3.
+- **Scope.** Python programming as taught in CS.10001: variables and basic data types, conditionals, loops, functions, local and global variables, strings, lists, tuples, sets, dictionaries, text processing, objects, user interface programming, and course modules such as cs1robots and cs1media.
+- **Exam rules.** Bring your student ID card (a mobile ID card is also accepted). Electronic devices, printed materials, handwritten notes, and blank paper are not allowed. You cannot take the exam if you are more than 15 minutes late. TAs do not answer questions about the exam. **Cheating results in an F.**
+- **Grade.** If you pass with a B- or better, you may accept the grade or give it up and take the course. Results are announced the day after the exam. To give up the grade, reply to the result email by 23:59 on that day. Otherwise, it becomes your CS.10001 grade.
 
-**Lab Attendance Check.** Lab attendance is granted only when you (1) complete the lab practice, (2) receive a check/verification from the TA, and (3) sign the attendance sheet in the presence of the TA. If you do not sign the attendance sheet, your attendance will not be recorded, even if you participated. Students who arrive more than 15 minutes late will not be allowed to enter the lab session.
-
-If you cannot attend your scheduled lab session, or if you expect that you will be unable to attend, you may make up the lab by attending another lab session. A valid make-up lab will earn 5 Practice points.  A make-up lab will be counted only if you attend a lab session covering the same content. Attending a lab session that is covering different content/progress will not be counted as a make-up. The same late policy applies to make-up labs: if you arrive more than 15 minutes late, you will not be allowed to participate. If student want to claim their attendance record, student must send a mail to lab head TA in 6 days after the class.
-
-**Approved Absence.** Approved absences are recognized only for the following reasons: 1) menstrual leave, 2) military service, 3) illness, 4) family events, 5) business trips, and 6) requests from university offices (excluding festivals).
-
-Menstrual leave must be requested through the KAIST system. If a Lecture and Lab are scheduled on the same day, only the Lecture will be excused.
-
-All excused absences except menstrual leave must be requested via a Google Form (https://forms.gle/QiBUHQ9s5VsmMG9e6) within 6 days of absence. You must also submit the original documents to Room 522, Building N1 within 6 days of absence. For all other excused absences, if a Lecture and Lab are scheduled on the same day, both the Lecture and the Lab will be excused. 
-
-- Military Service. You must submit an official participation/attendance confirmation.
-- Illness. Only the following documents are accepted:
-  - An medical certificate issued for the class date, or
-  - An hospitalization certificate that includes the class date.
-  - Prescriptions and medical receipts/billing statements are not accepted.
-- Family Events
-  - Marriage(self): 5 days from the marriage date, requires wedding invitation.
-  - Childbirth(self or spouse): 20 days from the birth date, requires birth certificate, (with certificate of family relations, if spouse)
-  - Bereavement:
-    - Spouse; parent(s) of self or spouse: 5 days from the date of bereavement.
-    - Grandparent(s) of self or spouse; children and children’s spouses; siblings of self or spouse: 3 days from the date of bereavement.
-  - Requires death certificate and family relationship certificate
-- Business Trips: Must be requested via the KAIST ERP system, and you must attach the approved travel request form (with final approval completed).
-- Requests from University Offices: You must attach official proof of participation bearing the department office seal/stamp of the relevant university office.
-
-
-### Pass exam
-In the first week of the semester, we offer a "Pass Exam," which students who have already learned programming can take to fulfill the CS.10001 requirement.
-
-The pass exam consists of a 150-minute programming exam. Note that the pass exam can consists of CS.10001 modules like cs1robots, cs1media, and cs1graphics modules.
-Accessing any website excluding the exam platform is strictly prohibited.
-
-**If you pass the exam with an A- or better, you cannot discard the score. You should accept your CS.10001 score.**
-If you pass the exam with a B+, B0 or B-, you can choose to accept the score as your CS.10001 score or to give up the score and take the CS.10001 course.
-
-You can find more information about the pass exam on the KAIST portal’s announcement board.
-According to the KAIST rule from ART, **only those who have never taken the CS.10001 can apply for the waiver exam.**
-If you need more information about pass exam, please mail to ART.
-
-After the pass exam enrollment, representative head TA will send you a mail with detailed instructions.
-
-### Repeating students (Course retake policy)
-Students who have already taken advanced courses involving programming and all students who are majoring in the following departments cannot retake CS.10001 if they have already passed CS.10001: School of Electrical Engineering, School of Computing, Information & Communications Engineering, and Industrial & Systems Engineering.
-
-All repeating students cannot receive a grade better than A- by KAIST policy.
-
-### Teaching Materials
-CS.10001 uses the following materials:
--	**Practical Programming**: An Introduction to Computer Science Using Python 3.6 (3rd Edition) by Paul Gries, Jennifer Campbell, and Jason Montojo, Pragmatic Bookshelf, 2017, ISBN 978-1680502688
-    -	A Korean translation is also available (ISBN 978-8960771338)
--	**Robot lecture notes** Lecture notes to be used together with cs1robots.py.
--	**Photo processing lecture notes** Lecture notes to be used with cs1media.py.
--	**Tutorial for cs1graphics**
-
-The slides used in the lectures will also be available online, and there will be slides for every lab session.
- 
-### Software
-We will use the following freely available software: Python 3, Python Imaging Library (Pillow), cs1graphics.py, cs1robots.py, and cs1media.py.
-
-#### Section
-- Lecture Date & Time: Monday 10:30 AM-12:30 PM 
-- Lecture Rooms: Creative Bldg. (E11) 304 (A, B, C, D, E), Creative Bldg. (E11) 104 (Turman Hall) (F, G, H, I, J) 
-- Lab Rooms: Creative Learning Building (E11) 307 - A, C, E, G, I / 308 - B, D, F, H, J
-- Lab Dates & Times: 
- 
-|               | Mon   | Tue   | Wed   | Thu   | Fri   |
-|---------------|-------|-------|-------|-------|-------|
-|  9:00 - 12:00 |       | C & D |       | G & H | I & J |
-| 13:00 - 16:00 | A & B |       | E & F |       |       |
+If you have already passed CS.10001, you cannot retake it if you have taken advanced courses involving programming, or if you major in the School of Electrical Engineering, School of Computing, Information & Communications Engineering, Industrial & Systems Engineering, AI Computing, or AI Systems. By KAIST policy, repeating students cannot receive a grade better than A-.
