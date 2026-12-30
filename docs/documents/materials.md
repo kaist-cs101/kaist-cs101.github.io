@@ -9,7 +9,7 @@
   - [Graphics tutorial](/assets/files/cs1graphics.pdf) (cs1graphics.py)
 
 ## Past Exams
-These are past written (paper-based) exams.
+These are past written (paper-based) exams. The format and coverage of this semester's exams may differ.
 
 | Semester    | Midterm | Final |
 |-------------|---------|-------|

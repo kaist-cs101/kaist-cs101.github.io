@@ -1,5 +1,5 @@
 ## Links
-- Syllabus: TBD
+- [Syllabus](/assets/files/CS.10001_2027_Spring_Syllabus.pdf)
 - [Schedule](https://docs.google.com/spreadsheets/d/10xVyOK_lVVcDJUWkHUCmncVD8b-0WI-VtXW5Cx4XUEI)
 - [Materials](/materials/)
 - Elice: TBD
@@ -45,7 +45,7 @@ All lecture notes, code, slides, and programming tasks are provided on Elice, an
 The lab schedule is tentative. Changes will be posted on this website. For weekly dates, see the [course schedule](https://docs.google.com/spreadsheets/d/10xVyOK_lVVcDJUWkHUCmncVD8b-0WI-VtXW5Cx4XUEI).
 
 ## Grading
-CS.10001 grading is based on **four written (paper-based) exams** of 1 to 2 hours (**Weeks 4, 8, 12, and 16**), **each worth 25%**. The final score is the exam total minus deductions for absences and for late or missing homework. Homework is checked only for on-time submission, regardless of your score on it. A final score below 40 results in NR (or D+). Every student will receive a letter grade (A-F).
+CS.10001 grading is based on **four written (paper-based) exams** of 1 to 2 hours (**Weeks 4, 8, 12, and 16**; the exams in Weeks 4 and 12 may shift depending on the schedule), **each worth 25%**. The final score is the exam total minus deductions for absences and for late or missing homework. Homework is checked only for on-time submission, regardless of your score on it. A final score below 40 results in NR (or D+). Every student will receive a letter grade (A-F).
 
 **You will receive an F if:**
 - your final score is below 20,
@@ -86,6 +86,7 @@ The pass exam is for students who have already learned programming. Only student
 - **Format.** A two-hour written (paper-based) exam with five problems. Write your answers in Python 3.
 - **Scope.** Python programming as taught in CS.10001: variables and basic data types, conditionals, loops, functions, local and global variables, strings, lists, tuples, sets, dictionaries, text processing, objects, user interface programming, and course modules such as cs1robots and cs1media.
 - **Exam rules.** Bring your student ID card (a mobile ID card is also accepted). Electronic devices, printed materials, handwritten notes, and blank paper are not allowed. You cannot take the exam if you are more than 15 minutes late. TAs do not answer questions about the exam. **Cheating results in an F.**
+- **Past exams.** Selected past exams are on the [Materials](/materials/) page.
 - **Grade.** If you pass with a B- or better, you may accept the grade or give it up and take the course. Results are announced the day after the exam. To give up the grade, reply to the result email by 23:59 on that day. Otherwise, it becomes your CS.10001 grade.
 
 If you have already passed CS.10001, you cannot retake it if you have taken advanced courses involving programming, or if you major in the School of Electrical Engineering, School of Computing, Information & Communications Engineering, Industrial & Systems Engineering, AI Computing, or AI Systems. By KAIST policy, repeating students cannot receive a grade better than A-.
