@@ -1,9 +1,7 @@
-## (2027 Spring) CS.10001 Introduction to Programming
-
-### Links
-- [Course schedule (2027 Spring)](https://docs.google.com/spreadsheets/d/10xVyOK_lVVcDJUWkHUCmncVD8b-0WI-VtXW5Cx4XUEI)
+## Links
 - Syllabus: TBD
-- Practice materials: see "Materials and Software" below
+- [Schedule](https://docs.google.com/spreadsheets/d/10xVyOK_lVVcDJUWkHUCmncVD8b-0WI-VtXW5Cx4XUEI)
+- Elice: TBD
 
 ---
 

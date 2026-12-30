@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0"></meta>
-    <title>CS101 Introduction to Programming</title>
+    <title>CS.10001 Introduction to Programming</title>
     <script src="/assets/vendor/markdown-it.min.js"></script>
     <link rel="stylesheet" href="/assets/vendor/bulma.min.css"></link>
     <link rel="stylesheet" href="/assets/style.css"></link>
@@ -17,15 +17,14 @@
     <nav class="navbar has-background-grey-dark" role="navigation" aria-label="main navigation">
       <div class="navbar-brand">
         <a class="navbar-item has-text-white" href="/">
-          KAIST CS101
+          KAIST CS.10001
         </a>
       </div>
     </nav>
 
     <div class="main-container container" style="padding: 1.3rem;">
       <div class="content">
-        <h1>CS101: Introduction to Programming</h1>
-        <h3 id="semester">KAIST Spring/Fall 20**</h3>
+        <h1>CS.10001: Introduction to Programming (2027 Spring)</h1>
         
         <div id="main">
           Loading...
@@ -46,19 +45,7 @@
       function loadMainMarkdown() {
         loadMarkdown('/documents/main.md', 'main');
       }
-      function setSemester() {
-        var date = new Date();
-        var year = date.getFullYear();
-        var month = date.getMonth() + 1;
-        var season = 'Fall';
-        if (1 <= month && month <= 6) {
-          season = 'Spring';
-        }
-        var semester = 'KAIST ' + season + ' ' + year;
-        document.getElementById('semester').innerHTML = semester;
-      }
       loadMainMarkdown();
-      setSemester();
     </script>
   </body>
 </html>
