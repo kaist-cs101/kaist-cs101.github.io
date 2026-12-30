@@ -84,7 +84,7 @@ Except for menstrual leave, email the documents to [head_ta@cs101.kaist.ac.kr](m
 The pass exam is for students who have already learned programming. Only students who have never taken CS.10001 may apply. This semester, it is held on **Wednesday, March 3, 2027, at 19:00 in Bldg. N1, Rm. 102**.
 
 - **Format.** A two-hour written (paper-based) exam with five problems. Write your answers in Python 3.
-- **Scope.** Python programming as taught in CS.10001: variables and basic data types, conditionals, loops, functions, local and global variables, strings, lists, tuples, sets, dictionaries, text processing, objects, user interface programming, and course modules such as cs1robots and cs1media.
+- **Scope.** Python programming as taught in CS.10001: variables and basic data types, conditionals, loops, functions, local and global variables, strings, lists, tuples, sets, dictionaries, text processing, objects, user interface programming, basic AI programming with TensorFlow, and course modules such as cs1robots and cs1media.
 - **Exam rules.** Bring your student ID card (a mobile ID card is also accepted). Electronic devices, printed materials, handwritten notes, and blank paper are not allowed. You cannot take the exam if you are more than 15 minutes late. TAs do not answer questions about the exam. **Cheating results in an F.**
 - **Past exams.** Selected past exams are on the [Materials](/materials/) page.
 - **Grade.** If you pass with a B- or better, you may accept the grade or give it up and take the course. Results are announced the day after the exam. To give up the grade, reply to the result email by 23:59 on that day. Otherwise, it becomes your CS.10001 grade.
