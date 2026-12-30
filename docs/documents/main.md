@@ -1,6 +1,7 @@
 ## Links
 - Syllabus: TBD
 - [Schedule](https://docs.google.com/spreadsheets/d/10xVyOK_lVVcDJUWkHUCmncVD8b-0WI-VtXW5Cx4XUEI)
+- [Materials](/materials/)
 - Elice: TBD
 
 ---
@@ -76,14 +77,8 @@ Except for menstrual leave, email the documents to [head_ta@cs101.kaist.ac.kr](m
 
 ## Materials and Software
 - Software (free): Python 3, Pillow, cs1graphics.py, cs1robots.py, and cs1media.py
-  - [Python 3 libraries for CS.10001](/assets/files/cs101_libraries_py35.zip)
-  - [Robot worlds for CS.10001](/assets/files/worlds.zip)
 - Reference book (optional): Practical Programming: An Introduction to Computer Science Using Python 3.6 (3rd Edition) by Paul Gries, Jennifer Campbell, and Jason Montojo, Pragmatic Bookshelf, 2017, ISBN 978-1680502688 (Korean: 978-8960771338)
-- [Robot lecture notes](/assets/files/cs1robots.pdf) (cs1robots.py), [photo processing lecture notes](/assets/files/cs1media.pdf) (cs1media.py), and [tutorial for cs1graphics](/assets/files/cs1graphics.pdf)
-
-## Past Exams
-- [2026 Fall midterm and final exams](/assets/files/pastExams/2026_Fall_Exams.pdf)
-- [2026 Fall midterm and final exam answers](/assets/files/pastExams/2026_Fall_Exam_Answers.pdf)
+- The CS.10001 libraries, lecture notes, and past exams are on the [Materials](/materials/) page.
 
 ## Pass Exam and Course Retake
 The pass exam is for students who have already learned programming. Only students who have never taken CS.10001 may apply. This semester, it is held on **Wednesday, March 3, 2027, at 19:00 in Bldg. N1, Rm. 102**.
